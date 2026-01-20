@@ -1,0 +1,84 @@
+
+.TopHeader .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+}
+.TopHeader .container .Logo {
+    width:80px;
+}
+.TopHeader .container .Logo img{
+    width: 100%;
+}
+.TopHeader .container .SearchBox {
+    width: 500px;
+    display: flex;
+    align-items: center;
+    background-color: var(--bg_color);
+    border-radius: 30px;
+    border: 1px solid var(--main_color);
+}
+.TopHeader .container .SearchBox input{
+    height: 45px;
+    width: 440px;
+    padding: 5px 15px 5px 20px;
+    background-color: var(--bg_color);
+    border-radius: 30px 0 0 30px;
+    font-size: 16px;
+    border: none;
+    outline: none;
+}
+.TopHeader .container .SearchBox button {
+    width: 60px ;
+    height: 45px;
+    border: none;
+    border-radius: 0 30px 30px 0 ;
+    background-color: var(--main_color);
+    cursor: pointer;
+
+}
+.TopHeader .container .SearchBox button svg {
+    font-size: 16px;
+    fill: var(--white_color);
+}
+.TopHeader .container .HeaderIcons {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.TopHeader .container .HeaderIcons .icons {
+    position: relative;
+    cursor: pointer;
+}
+.TopHeader .container .HeaderIcons .icons svg {
+    font-size: 30px;
+}
+.TopHeader .container .HeaderIcons .Count{
+    position: absolute;
+    top: -5px;
+    right: -10px;
+    background: var(--main_color);
+    color: var(--white_color);
+    width: 20px;
+    height: 20px;
+    text-align: center;
+    line-height: 20px;
+    font-size: 11px;
+    border-radius: 100%;
+}
+@media (max-width:992px){
+    .TopHeader .container {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+    .TopHeader .container .BoxSearch_container {
+        max-width: 300px;
+    }
+    .TopHeader .container .BoxSearch_container .SearchBox {
+        width: 100%;
+    }
+
+}

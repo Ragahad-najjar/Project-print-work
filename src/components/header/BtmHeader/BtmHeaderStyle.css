@@ -1,0 +1,131 @@
+.BtmHeader .Container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--main_color);
+    padding: 0 50px;
+}
+.BtmHeader .Container .NavBar {
+    width: 60%;
+    height: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.BtmHeader .Container .NavBar .categoryNavBar .categoryNavBar_Btn {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    cursor: pointer;
+}
+.BtmHeader .Container .NavBar .categoryNavBar svg{
+    fill: var(--white_color);
+    font-size: 24px;
+}
+.BtmHeader .Container .NavBar .categoryNavBar p{
+    font-size:16px ;
+    font-weight:600 ;
+    color: var(--white_color);
+    position: relative;
+}
+.BtmHeader .Container .NavBar .categoryNavBar .categoryNavBar_list{
+    position: absolute;
+    left: 3%;
+    display: flex;
+    width: 200px;
+    max-height: 400px;
+    overflow-y: auto;
+    background-color: var(--white_color);
+    border: 1px solid #999;
+    flex-direction: column;
+    z-index: 1000;
+}
+.BtmHeader .Container .NavBar .categoryNavBar .categoryNavBar_list a{
+    padding:14px 10px;
+    border-bottom: 1px solid var(--border_color);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--color_heading);
+}
+.BtmHeader .Container .NavBar .categoryNavBar .categoryNavBar_list a:last-child{
+    border-bottom: 0;
+}
+.BtmHeader .Container .NavBar .ListNavBar {
+    display: flex;
+    height: 100%;
+}
+.BtmHeader .Container .NavBar .ListNavBar ul{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.BtmHeader .Container .NavBar .ListNavBar ul li{
+    display: flex;
+    align-items: center;
+    padding: 0 5px;
+}
+.BtmHeader .Container .NavBar .ListNavBar ul li a{
+    font-size: 18px;
+    font-weight: 400;
+    color: var(--white_color);
+    text-decoration: none;
+}
+.BtmHeader .Container .NavBar .ListNavBar ul li.active {
+    background-color: #8d00ca;
+    height: 100%;
+    
+}
+.BtmHeader .Container .Icon_nav svg {
+    fill: var(--white_color);
+    font-size: 22px;
+
+}
+.modal-overlay ,
+.welcome-message{
+    position: fixed;
+    top: 50%;
+    left: 30%;
+    z-index: 10000;
+    width: 450px;
+    max-height: 400px;
+    padding: 10px;
+    border: 1px solid var(--border_color);
+    background-color: var(--bg_color);
+}
+.modal-overlay .modal-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.modal-overlay .login-modal .login-form{
+    display: flex;
+    flex-direction: column; 
+    gap: 20px; 
+}
+
+.modal-overlay .login-modal .login-form .form-group {
+    display: flex;
+    gap: 20px;
+}
+.modal-overlay .login-modal .login-form .submit-btn{
+    background-color: var(--main_color);
+    border: none;
+    border-radius: 2px;
+    height: 50px;
+    font-size: 16px;
+    font-weight: 400;
+    color: white;
+}
+.modal-overlay .close-btn {
+    width: 28px;
+    height: 28px;
+    border: none;
+}
+.modal-overlay .login-modal .login-form .form-group input {
+        width: 100%;
+    margin-bottom: 10px;
+    padding: 10px;
+}

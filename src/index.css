@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+/*   font-family: "Inter", sans-serif;
+    font-family: "DM Sans", sans-serif; */
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+:root{
+    --main_color: rgb(128,67,184);
+    --p_color: #7b7b7b;
+    --bg_color:#f3f3f3;
+    --white_color:#fff;
+    --color_heading:#253237;
+    --border_color:#d6d6d6d5;
+}
+body{
+    background-color:#fff;
+    font-family: "Inter", sans-serif;
+}
+h1,h2,h3,h4,h5,h6{
+    color: var(--color_heading);
+    font-family: "DM Sans", sans-serif; 
+}
